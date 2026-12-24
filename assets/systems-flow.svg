@@ -59,7 +59,7 @@
       <animate attributeName="stroke-opacity" values="0.5;1;0.5" dur="2.6s" repeatCount="indefinite"/>
     </rect>
     <text x="424" y="81" text-anchor="middle" class="lbl">🧭 Breadcrumb</text>
-    <text x="424" y="98" text-anchor="middle" class="sublbl">field sales · 19 territories</text>
+    <text x="424" y="98" text-anchor="middle" class="sublbl">field sales · preparing pilot</text>
   </g>
   <g>
     <rect x="318" y="125" width="212" height="50" rx="8" fill="#161b22" stroke="#79c0ff">

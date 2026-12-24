@@ -19,7 +19,7 @@
 ## 👋 The 10-second version
 
 > I'm a full-stack developer who ships **production software that runs businesses every day.**
-> At a wholesale food distributor I've built and operate **15+ internal systems** — a field-sales platform, a full CMMS that replaced a paid SaaS, warehouse boards, food-safety compliance tools — plus **live client websites through my freelance studio, [LocalFix](https://localfix.now)** (including a government agency's public site), and **a complete IPTV player for Android TV / Fire TV** built from scratch.
+> At a wholesale food distributor I've built and operate **15+ internal systems** — a full CMMS that replaced a paid SaaS, warehouse boards, food-safety compliance tools — plus **live client websites through my freelance studio, [LocalFix](https://localfix.now)** (including a government agency's public site), and **a complete IPTV player for Android TV / Fire TV** built from scratch.
 >
 > **Node.js · React · React Native · TypeScript · Python · SQL** — and I bring AI in where it actually earns its place.
 
@@ -56,7 +56,7 @@ Remote-only 10-foot UI on **Expo + react-native-tvos**: live TV with instant zap
 <td width="50%" valign="top">
 
 ### 🧭 Breadcrumb — Field Sales Platform
-**The sales team's command center: ~15 reps, 19 territories, ~10,000 accounts.**  
+**A command center for a sales team of ~15 reps, 19 territories and ~10,000 accounts.** *(built, preparing for pilot)*  
 Live territory map, team feed, offline-first check-ins, visit plans, cadence tracking, and win-back / new-opening leads mined from licence data. **1,196 backend + 379 frontend tests**, plus a 225-screenshot reachability sweep across five device profiles.
 
 `Node.js` `Express` `React`
@@ -78,7 +78,6 @@ Work orders with a one-decision-per-screen wizard, parts inventory on an **appen
 ### 🥩 ShoushaBox
 **Replaced a paper workflow that ran the cut floor.**  
 Pulls live orders from the ERP, assigns cuts to the team, and tracks start/end times on warehouse TVs — now the floor's daily source of truth. Bilingual EN/ES with Sato label printing.
-Public code: [warehouse-ui](https://github.com/shousha401/warehouse-ui) · [warehouse-backend](https://github.com/shousha401/warehouse-backend)
 
 `Node.js` `React` `Vite` `SQLite` `MSSQL`
 
@@ -98,9 +97,9 @@ Live status probes on the whole fleet, a read-only ops dashboard, incident email
 
 ### 🖥️ Internal IT Platform
 **One app that replaced a paid SaaS contract — and kept growing.**  
-Began as a printer/toner SNMP monitor (45 printers, email alerts, dashboards) and became an all-in-one: helpdesk ticketing, an **AI-powered EN→ES PDF translator**, QR asset inventory, and usage analytics.
+Began as a printer/toner SNMP monitor (45 printers, email alerts, dashboards) and became an all-in-one: helpdesk ticketing, an **EN→ES PDF translator**, QR asset inventory, and usage analytics.
 
-`Node.js` `Express` `SQLite` `SNMP` `OpenAI`
+`Node.js` `Express` `SQLite` `SNMP` `DeepL` `LibreTranslate`
 
 </td>
 <td width="50%" valign="top">
@@ -266,7 +265,7 @@ Every feature traces to a numbered spec contract; **589 tests** where every guar
 
 ## 🚀 Currently Exploring
 
-Bringing AI into line-of-business software — where LLMs genuinely help in operations, inventory, and customer-facing tools, **and where they don't.** Two live examples: the EN→ES translator in my IT platform (AI doing real, boring, useful work), and **Ask JD** — an on-prem LLM + RAG proof-of-concept that answers natural-language questions against the company's ERP and warehouse data, read-only, with a tiered PII model.
+Bringing AI into line-of-business software — where LLMs genuinely help in operations, inventory, and customer-facing tools, **and where they don't.** Two examples: the machine-translation EN→ES PDF tool in my IT platform (real, boring, useful work), and **Ask JD** — an on-prem LLM + RAG proof-of-concept that answers natural-language questions against the company's ERP and warehouse data, read-only, with a tiered PII model.
 
 The interesting question isn't *"can we add AI to this?"* — it's *"should we?"*
 
